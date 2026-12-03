@@ -5,7 +5,7 @@
 - 3.12.2026
 - Marx Sagerer
 - Bilder orten
-- [Aufgabenstellung] (https://www.franzmatejka.at/htl/doc/ITSI_3/OSINT/01-Searchlight/imint.html)
+- [Aufgabenstellung](https://www.franzmatejka.at/htl/doc/ITSI_3/OSINT/01-Searchlight/imint.html)
 
 
 ### Werkzeug:
