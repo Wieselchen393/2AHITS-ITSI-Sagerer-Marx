@@ -32,11 +32,11 @@ sl{piccadilly circus}
 ```
 sl{1906}
 ```
-- Wikipedia Seite der Station
+- [Wikipedia Seite der Station](https://de.wikipedia.org/wiki/Piccadilly_Circus)
 ```
 sl{4}
 ```
-- Wikipedia Seite der Station
+- [Wikipedia Seite der Station](https://de.wikipedia.org/wiki/Piccadilly_Circus)
 ### Task4
 ```
 sl{vancouver international airport}
@@ -62,24 +62,24 @@ sl{allan street}
 ```
 sl{+447878 839128}
 ```
-- Auf der Homepage des Restaurants (auffindbar durch die Adresse)
+- Auf der [Homepage](https://www.facebook.com/weecoffeeshop) des Restaurants (auffindbar durch die Adresse)
 ```
 sl{theweecoffeeshop@aol.com}
 ```
-- Homepage
+- [Homepage](https://www.facebook.com/weecoffeeshop)
 ```
 sl{cochrane}
 ```
-- Homepage
+- [Homepage](https://www.facebook.com/weecoffeeshop)
 ### Task6
 ```
 sl{katz's deli}
 ```
-- google lens -> Wikipedia für den Spitznamen
+- google lens -> [Wikipedia](https://de.wikipedia.org/wiki/Katz%E2%80%99s_Delicatessen) für den Spitznamen
 ```
 sl{andrew knowlton}
 ```
-- Wikipedia
+- [Wikipedia](https://de.wikipedia.org/wiki/Katz%E2%80%99s_Delicatessen)
 
 ### Task7
 ```
@@ -90,13 +90,13 @@ sl{rudolph the chrome nosed reindeer}
 ```
 sl{kjersti stensrud}
 ```
-- Wikipedia seites der Statue
+- Einfache Google suche kombiniert mit lens
 
 ### Task8
 ```
 sl{lady justice}
 ```
-
+- google lens
 ```
 sl{alexandria, virginia}
 ```
