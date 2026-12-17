@@ -64,7 +64,10 @@ Ms Marchetti,
 This email is automaticly sent. As you might be aware the year is about to end and you have not sent 
 us your Tax return. If you dont sent one, we will calculate the taxes of  with the total profit of the average  4,180 circulation per issue. This would be around 3% than last year. You could write some taxes of if you for example donated some of the profit to charity (for example from winter market sales)
 ```
-
+### Gegenmaßnahmen
+- kein offensichtliches E-Mail Schema verwenden z.B. employee2343@...
+- Sensible Daten nur im privaten Firmennetzwerk speichern
+- Die Informationen auf der Mitarbeiter sollten möglichst minimal sein
 ### Eigene Datein
 - Word: erstell Datum, veränderungs Datum, Besitzer, größe, Auf welchen Rechner es gespeichert ist
 - Foto: manchmal Ort, Datum, orientierung, Album zugehörigkeit, größe, Auflösung, MP
