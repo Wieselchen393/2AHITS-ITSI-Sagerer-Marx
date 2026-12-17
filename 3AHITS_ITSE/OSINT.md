@@ -74,6 +74,7 @@ us your Tax return. If you dont sent one, we will calculate the taxes of  with t
 - kein offensichtliches E-Mail Schema verwenden z.B. employee2343@...
 - Sensible Daten nur im privaten Firmennetzwerk speichern
 - Die Informationen auf der Mitarbeiter sollten möglichst minimal sein
+- Metadaten von Datein immer entfernen
 
 ### Eigene Datein
 - Word: erstell Datum, veränderungs Datum, Besitzer, größe, Auf welchen Rechner es gespeichert ist
