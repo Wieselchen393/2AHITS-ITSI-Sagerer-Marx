@@ -33,8 +33,19 @@
 
 ### Metadatein
 - jfrostwood
--
 - Jamie Frostwood
+- Zusätzliche Informationen
+```
+Author                          : jfrostwood
+Create Date                     : 2025:11:14 09:42:17+00:00
+Creator                         : Microsoft Word
+Modify Date                     : 2025:11:14 09:42:17+00:00
+Producer                        : Microsoft Word
+Subject                         : Circulation and readership review
+Title                           : The Wareville Gazette - Annual Report 2025
+Trapped                         : False
+
+```
 
 ### Profil
 - Marguerite Holloway marguerite.holloway@gazette.thm mholloway: Bearbeitet bei Gazette seit 2011. Lebt an der Hafenstraße
